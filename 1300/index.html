@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>elbadrawy PS4 13.00</title>
+<style>
+body{margin:0;font-family:Arial;background:#001233;color:#fff;text-align:center;padding:40px 10px}
+h1{font-size:55px;margin:10px}
+.shop{font-size:32px;font-weight:bold}
+.fw{font-size:25px;margin:20px}
+button{font-size:30px;font-weight:bold;padding:18px 50px;border:0;border-radius:15px;background:#00c853;color:#fff}
+.phone{font-size:38px;font-weight:bold;direction:ltr;margin-top:30px}
+#wrap{width:85%;height:25px;background:#333;margin:25px auto;border-radius:20px;overflow:hidden;display:none}
+#bar{height:100%;width:0;background:#00e5ff}
+#pct{font-size:26px}
+</style>
+</head>
+<body>
+<h1>elbadrawy</h1>
+<div class="shop">بلايستيشن التوأمان</div>
+<div class="fw">تهكيرة PS4 نظام 13.00 فما دون<br>GoldHEN</div>
+<button onclick="start()">تشغيل التهكيرة</button>
+<div id="wrap"><div id="bar"></div></div>
+<div id="pct"></div>
+<div class="phone">01008395192</div>
+<script>
+function start(){
+document.getElementById('wrap').style.display='block';
+var i=0;
+var t=setInterval(function(){
+i++;
+document.getElementById('bar').style.width=i+'%';
+document.getElementById('pct').innerHTML=i+'%';
+if(i>=100){clearInterval(t);}
+},30);
+}
+</script>
+</body>
+</html>
