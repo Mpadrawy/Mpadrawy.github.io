@@ -33,7 +33,7 @@ var t=setInterval(function(){
 i++;
 document.getElementById('bar').style.width=i+'%';
 document.getElementById('pct').innerHTML=i+'%';
-if(i>=100){clearInterval(t);}
+if(i>=100){clearInterval(t);document.getElementById('pct').innerHTML='جاري تشغيل GoldHEN...';setTimeout(function(){window.location.href='https://psx8.github.io/1300/';},1000);}
 },30);
 }
 </script>
